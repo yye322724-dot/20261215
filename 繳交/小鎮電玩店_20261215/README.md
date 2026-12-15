@@ -7,9 +7,10 @@ title: 程式設計與實習（一）：小鎮電玩店（三小時實作）　�
 # 程式設計與實習（一）：小鎮電玩店（三小時實作）　作業筆記
 
 :::info
-🌐 **作品網站（可直接執行）**：https://yye322724-dot.github.io/arcade-town/
-📦 **程式碼壓縮檔下載**：https://yye322724-dot.github.io/arcade-town/%E7%B9%B3%E4%BA%A4/%E5%B0%8F%E9%8E%AE%E9%9B%BB%E7%8E%A9%E5%BA%97_20261215/%E5%B0%8F%E9%8E%AE%E9%9B%BB%E7%8E%A9%E5%BA%97_20261215_%E7%A8%8B%E5%BC%8F%E7%A2%BC.zip
-💻 **GitHub 原始碼**：https://github.com/yye322724-dot/arcade-town
+🌐 **作品網站（可直接執行）**：https://yye322724-dot.github.io/20261215/
+📦 **程式碼壓縮檔下載**：https://yye322724-dot.github.io/20261215/%E7%B9%B3%E4%BA%A4/%E5%B0%8F%E9%8E%AE%E9%9B%BB%E7%8E%A9%E5%BA%97_20261215/%E5%B0%8F%E9%8E%AE%E9%9B%BB%E7%8E%A9%E5%BA%97_20261215_%E7%A8%8B%E5%BC%8F%E7%A2%BC.zip
+💻 **GitHub 原始碼**：https://github.com/yye322724-dot/20261215
+📝 **HackMD 筆記**：https://hackmd.io/@anliy/SJMRQNRxXe
 :::
 
 ## 詢問AI_1
@@ -1392,7 +1393,7 @@ body.mobile-mode #clear-banner {
 
 ## 作業檢核清單
 
-> 完成 6 / 8 項（打包時間：2026/12/15 11:27:28）
+> 完成 6 / 8 項（打包時間：2026/12/15 11:28:10）
 
 - [x] 有詢問 AI 的筆記紀錄（1 段）
 - [x] 驗收條件全部通過（5 / 5）
